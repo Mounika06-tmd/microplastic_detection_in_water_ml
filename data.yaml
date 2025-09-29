@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['dirt', 'fiber', 'fragment', 'pellet']
+
+roboflow:
+  workspace: mounika-g1mge
+  project: plastic-detection-instance-segmentation-51wy4
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/mounika-g1mge/plastic-detection-instance-segmentation-51wy4/dataset/1
